@@ -1,4 +1,4 @@
-Sl. No. | LENGTH | WIDTH | THICKNESS | VOLUME | WEIGHT |   | VOLUME | WEIGHT | MJ/m^3 | MJ/KG | MJ
+Sl. No. | LENGTH | WIDTH | THICKNESS | VOLUME | WEIGHT |   | VOLUME | WEIGHT | MJ/m^3 | MJ/KG | MJ |
 -- | -- | -- | -- | -- | --
 1 | acrylic sheet |  | L=7cm,B=7cm, H=3cm | 1 | -
 2 | Spiral | Copper wire | Pitch=30cm,  3Rotations | 1 | winding
