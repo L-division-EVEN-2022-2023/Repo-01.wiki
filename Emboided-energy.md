@@ -1,16 +1,16 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+Sustainability in Engineering(Embodied energy calculation)
+|Sl.no|Consumables| | |Specification  as per BOM | | | Qty | |Total | | Unit embodied energy | Total embodied energy| Alternate|
+|-----|-----------|-|-|--------------------------|-|-|-----|-|------|-|----------------------|----------------------|----------|
+| | |length(m)|width(m)|thickness(m)|volume(m^3)|weight(kg)| |volume(m^3)|weight(kg)|mjm^3|mjkg| |
+|1|Acrylic sheet|0.177|0.2545|0.01|4.5x10^-4|5.4x10^-1|1|4.5x10^-4|5.4x10^-1| |117|63.18|
+|2|Acrylic sheet|0.177|0.135|0.006|1.43x10^-3|1.720|1|1.43x10^-3|1.720| |117|201.29|
+|3|Foam sheet|0.0348|0.0348|0.008|0.00074|0.04608|1|0.004461|0.27678| |85|23.5263|
+|4|Foam sheet|0.61|0.61|0.01|0.00372|0.2307|1|0.004461|0.27678| |85|23.5263|
+|5|L-Clamp|0.05|0.025|0.001|1.25x10^-6|0.00975|14|17.5x10^-6|0.1365| |153|20.8845|
+|6|Stud rod|0.5|r=0.003|  |1.4139x10^-5|0.0383|1|  |0.03831| |191|7.31|
+|7|aluminium rod|0.45|r=0.003| |1.2725x10^-5|0.03448|1| |0.0034485| |191|6.586|
+|8|nylon rod|0.1|r=0.005| |7.855x10^-6|0.008954|1| |0.01182| |148|1.749|
+|9|nylon rod|0.05|r=0.004| |2.5136x10^-6|0.002865|1| |0.01182| |148|1.749|
+|10|copper spiral|3|r=1.6x10^-3 | |2.412x10^-5| |1|2.412^-5| | |631160|15.22|
 
-Consumables | Specification as per BOM | QTY | Total | Unit Emboided Energy | Total Emboided Energy
--- | -- | -- | -- | -- | --
-Acrylic sheet |   | 2 |   |   |  
-Foam sheet  |   | 2 |   |   |  
-Aluminium holow rod |   | 2 |   |   |  
-Nylon rod  |  | 5 |   |   |  
-L-clamp |  | 5 |   |   |  
-Nut and bolt |  | -- |  |  | 
 
-<!--EndFragment-->
-</body>
-</html>
